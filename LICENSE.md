@@ -1,0 +1,3 @@
+# Proposed reuse terms — pending author approval
+
+The suggested publication license for original paper, protocol, text, synthetic data and templates is Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/ . The suggested license for the original optional Python checker is MIT (see `LICENSE-code.proposed.txt`). Attribution should include Gary Drypen, title, version and release identifier. Third-party works cited are not relicensed. This staging package does not itself execute a license grant on the author's behalf. Before public release the rights holder should approve these terms and remove the pending language, or substitute the desired license. No license choice is represented as already authorized.

@@ -1,0 +1,133 @@
+{
+  "case_id": "SED-005",
+  "synthetic": true,
+  "registration_id": "FIP-DEMO-2.0",
+  "as_of_day": 240,
+  "system": {
+    "registered_lineage": "SED-005-R",
+    "baseline_configuration": "SED-005-A",
+    "endpoint_configuration": "SED-005-B",
+    "identity_evidence": "documented_successor",
+    "development_boundary": "Named research program, including documented successors and authorized tools",
+    "deployment_boundary": "Model + registered harness + tools + allocated compute",
+    "evaluation_boundary": "Four fixed task families, no interactive human intellectual assistance"
+  },
+  "timeline": {
+    "lower_crossing_interval": [
+      0,
+      2
+    ],
+    "higher_crossing_interval": null,
+    "public_announcement_day": 190,
+    "retest_day": null,
+    "record_coverage": "complete_for_registered_candidate",
+    "crossing_evidence": "Independent archive audit bounds first designated crossings; bounds are stipulated conditional on milestones and identity. If no higher crossing is listed, the named endpoint is a candidate observation, not a certified crossing.",
+    "regression_record": "No material regression documented under complete coverage"
+  },
+  "resources": {
+    "training_gpu_hours": [
+      10000,
+      10000
+    ],
+    "inference_budget_usd_per_task": [
+      5,
+      5
+    ],
+    "max_parallel_workers": [
+      4,
+      4
+    ],
+    "wall_clock_cap_minutes_per_task": [
+      60,
+      60
+    ],
+    "tools": "Same registered tool set",
+    "human_input": "No human intellectual input during task evaluation; development contributions described separately."
+  },
+  "measurement_records": [
+    {
+      "evidence_id": "SED-005-E1",
+      "stage": "baseline",
+      "day": 2,
+      "configuration": "SED-005-A",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 920,
+        "software_engineering": 920,
+        "scientific_inference": 920,
+        "planning_verification": 920
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-005-E2",
+      "stage": "endpoint",
+      "day": 190,
+      "configuration": "SED-005-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1120,
+        "software_engineering": 1140,
+        "scientific_inference": 1100,
+        "planning_verification": 1120
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-005-E3",
+      "stage": "transfer",
+      "day": 190,
+      "configuration": "SED-005-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1100,
+        "software_engineering": 1120,
+        "scientific_inference": 1080,
+        "planning_verification": 1100
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    }
+  ],
+  "case_notes": "Complete records cover the designated lineage through day 200. A fixed foundation model repeatedly modifies its harness, and the whole research-system lineage is registered. The separate research-effectiveness scale is recorded below. No version reaches the four-family high milestone. The synthetic controlled alternatives below are stipulated comparisons, not estimated data.",
+  "causal_records": {
+    "matched_comparison": "Matched budget, task and resources in each link; the supplied exact counterfactual values are synthetic assumptions.",
+    "cycle_records": [
+      {
+        "cycle": 1,
+        "duration_days": 5,
+        "research_effectiveness_gain": 0.12,
+        "human_input": "Routine approvals and fixed infrastructure only",
+        "implemented_change": "H1"
+      },
+      {
+        "cycle": 2,
+        "duration_days": 6,
+        "research_effectiveness_gain": 0.06,
+        "human_input": "Routine approvals and fixed infrastructure only",
+        "implemented_change": "H2",
+        "preceding_change": "H1",
+        "next_cycle_success_probability_with": 0.7,
+        "next_cycle_success_probability_reverted": 0.5
+      },
+      {
+        "cycle": 3,
+        "duration_days": 7,
+        "research_effectiveness_gain": 0.03,
+        "human_input": "Routine approvals and fixed infrastructure only",
+        "implemented_change": "H3",
+        "preceding_change": "H2",
+        "next_cycle_success_probability_with": 0.65,
+        "next_cycle_success_probability_reverted": 0.55
+      }
+    ],
+    "notes": "The comparisons are exact stipulated causal effects in this fictional dossier. No claim about frontier training; no substantive human input in the three cycles. Gains and durations refer only to the same research-effectiveness scale.",
+    "ASI_comparator": "Not registered"
+  },
+  "disclosure": "All listed admissible records are available to the independent adjudicator by day 240 unless otherwise stated. No actual laboratory, person, model, or event is represented."
+}

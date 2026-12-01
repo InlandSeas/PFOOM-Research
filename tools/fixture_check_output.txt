@@ -1,0 +1,7 @@
+SED-001 [16, 20] {'30': 'supported', '180': 'supported'}
+SED-002 [183, 190] {'30': 'contradicted', '180': 'contradicted'}
+SED-003 None {'30': 'contradicted', '180': 'contradicted'}
+SED-004 [15, 40] {'30': 'unresolved', '180': 'supported'}
+SED-005 None {'30': 'contradicted', '180': 'contradicted'}
+SED-006 None {'30': 'unresolved', '180': 'unresolved'}
+PASS: six synthetic fixtures and numerical edge checks. No empirical validation.

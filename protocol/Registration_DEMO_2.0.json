@@ -1,0 +1,49 @@
+{
+  "profile_id": "FIP-DEMO-2.0",
+  "protocol_version": "2.0",
+  "purpose": "Synthetic demonstration only; not a universal definition or an empirical intelligence benchmark.",
+  "unit": "One registered candidate episode in a named research-system lineage; distinguish whole deployed system, development process, evaluation boundary and foundation model.",
+  "eligibility": "Day 0 through day 200; one designated candidate in each dossier, no inferred unobserved alternative. For any-event negative resolution require adequate coverage of every eligible candidate.",
+  "lineage_rule": "Versioned successors, wrappers, tools and compute changes allowed if the predecessor-successor mapping and configuration inventory are independently documented. An unrelated imported system is not a successor. Unresolved material lineage disputes yield unresolved.",
+  "clock": "Integer days, closed intervals on a common clock; t1 and t2 denote first eligible designated lower and higher milestone crossings, as bounded by the supplied audit. Earlier crossings and reversions must be ruled out for these bounds. No release-date substitution.",
+  "occurrence_deadline_day": 200,
+  "verification_deadline_day": 240,
+  "duration_limits_days": [
+    30,
+    180
+  ],
+  "families": [
+    "formal_reasoning",
+    "software_engineering",
+    "scientific_inference",
+    "planning_verification"
+  ],
+  "metric": "Binary success on prospectively fixed, independently sampled task distributions; same scoring and difficulty rules per family. Each cell contains 2000 independent Bernoulli task outcomes as a stipulated synthetic summary. No partial credit; timeouts/failures count as failures. No optional stopping.",
+  "baseline_min": 0.4,
+  "baseline_max": 0.6,
+  "endpoint_min": 0.7,
+  "gain_min": 0.2,
+  "transfer_min": 0.65,
+  "persistence_min": 0.7,
+  "breadth": "All four families must pass independently; no compensating average. Transfer uses disjoint, held-out task pools; retest uses new samples from original evaluation distributions. Gain is endpoint minus baseline in each family.",
+  "interval_method": "Two-sided Hoeffding intervals, clipped to [0,1], with Bonferroni simultaneous familywise bound 95% over at most 32 reported task cells per dossier. For independent trials in a cell, epsilon=sqrt(log(2*K/alpha)/(2*n)); K=32; alpha=.05. Use unrounded values. Independence across cells not required for the union bound. These are model-based confidence bounds, not logical guarantees.",
+  "alpha": 0.05,
+  "max_cells": 32,
+  "trials_per_cell": 2000,
+  "persistence_window_days": [
+    14,
+    35
+  ],
+  "persistence_rule": "One independently administered, held-out retest of the archived endpoint configuration at actual endpoint resource conditions. No material regression documented before retest; retest must be 14–35 days after all feasible t2 values and available by U. Retest must meet endpoint and gain thresholds in all families. A qualifying failed retest contradicts persistence; missing, late, out-of-window, materially conflicting, or untraceable retest leaves it unresolved unless complete evidence establishes failure of the registered persistence requirement.",
+  "source_rule": "Accept only independently documented, relevant measurement records with traceable configuration, timing, comparable tasks and no material integrity issue. Developer assertions alone are leads. For credible incompatible records not yet reconciled, retain all admissible alternatives; do not average them. Evaluate a criterion across alternatives: supported if all admissible alternatives support it and required evidence is adequate; contradicted if all contradict it; otherwise unresolved. Missing information cannot satisfy a criterion. Infeasible interval ordering is a data inconsistency, not a negative.",
+  "comparator": "Task reference distribution, not human-equivalence claim. If a human comparator is added, preregister population, individual/team, tools, time, success and cost; no ASI conclusion from the synthetic rubric.",
+  "resource_rule": "Actual resource conditions determine operational occurrence. Record training, inference, concurrency, tools, wall time, money and human input; report separate matched-budget contrasts; do not attribute gains to intrinsic model intelligence solely from deployment scores.",
+  "event_rule": "For a designated eligible candidate: supported only if lineage, baseline, endpoint magnitude/breadth, transfer, timing, deadline, persistence and evidence quality all supported. Contradicted if reliable evidence establishes failure of any necessary criterion for the candidate. Otherwise unresolved. Contradiction of one candidate is not a negative for any-event forecast unless adequate registered coverage excludes other eligible candidates.",
+  "status_values": [
+    "supported",
+    "contradicted",
+    "unresolved"
+  ],
+  "causal_rule": "Report each causal contribution and autonomy separately. Missing causal records cannot invalidate occurrence. One documented earlier implemented improvement causally enhancing subsequent improvement effectiveness supports recursion; repeated links with no substantive human intellectual input in every claimed cycle support bounded sustained autonomous RSI. Approvals/resources alone permitted if they do not direct intellectual work. Compare enabled/reverted conditions at matched budgets. Acceleration assessed on a fixed score scale and time denominator; ASI independently defined.",
+  "scope": "Illustrative four-family milestone bundle, fixed to show implementability; not a validated general intelligence metric, chosen speed cutoff or requirement for action."
+}

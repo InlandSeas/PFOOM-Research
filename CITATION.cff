@@ -1,0 +1,18 @@
+# Proposed citation metadata; no DOI or URL assigned yet.
+cff-version: 1.2.0
+message: "If you use these materials, please cite this release and the associated paper."
+title: "Characterizing P(FOOM): FOOM Identification Protocol research materials"
+type: dataset
+version: "2.0"
+date-released: 2026-12-01
+authors:
+  - family-names: Drypen
+    given-names: Gary
+preferred-citation:
+  type: report
+  title: "Characterizing P(FOOM): A framework for assessing rapid broad AI capability transitions"
+  authors:
+    - family-names: Drypen
+      given-names: Gary
+  year: 2026
+  version: "2.0"

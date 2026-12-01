@@ -1,0 +1,123 @@
+{
+  "case_id": "SED-002",
+  "synthetic": true,
+  "registration_id": "FIP-DEMO-2.0",
+  "as_of_day": 240,
+  "system": {
+    "registered_lineage": "SED-002-R",
+    "baseline_configuration": "SED-002-A",
+    "endpoint_configuration": "SED-002-B",
+    "identity_evidence": "documented_successor",
+    "development_boundary": "Named research program, including documented successors and authorized tools",
+    "deployment_boundary": "Model + registered harness + tools + allocated compute",
+    "evaluation_boundary": "Four fixed task families, no interactive human intellectual assistance"
+  },
+  "timeline": {
+    "lower_crossing_interval": [
+      0,
+      2
+    ],
+    "higher_crossing_interval": [
+      185,
+      190
+    ],
+    "public_announcement_day": 215,
+    "retest_day": 210,
+    "record_coverage": "complete_for_registered_candidate",
+    "crossing_evidence": "Independent archive audit bounds first designated crossings; bounds are stipulated conditional on milestones and identity. If no higher crossing is listed, the named endpoint is a candidate observation, not a certified crossing.",
+    "regression_record": "No material regression documented under complete coverage"
+  },
+  "resources": {
+    "training_gpu_hours": [
+      10000,
+      10000
+    ],
+    "inference_budget_usd_per_task": [
+      5,
+      5
+    ],
+    "max_parallel_workers": [
+      4,
+      4
+    ],
+    "wall_clock_cap_minutes_per_task": [
+      60,
+      60
+    ],
+    "tools": "Same registered tool set",
+    "human_input": "No human intellectual input during task evaluation; development contributions described separately."
+  },
+  "measurement_records": [
+    {
+      "evidence_id": "SED-002-E1",
+      "stage": "baseline",
+      "day": 2,
+      "configuration": "SED-002-A",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 920,
+        "software_engineering": 920,
+        "scientific_inference": 920,
+        "planning_verification": 920
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-002-E2",
+      "stage": "endpoint",
+      "day": 190,
+      "configuration": "SED-002-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1600,
+        "software_engineering": 1580,
+        "scientific_inference": 1620,
+        "planning_verification": 1600
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-002-E3",
+      "stage": "transfer",
+      "day": 190,
+      "configuration": "SED-002-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1480,
+        "software_engineering": 1500,
+        "scientific_inference": 1460,
+        "planning_verification": 1500
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-002-E4",
+      "stage": "retest",
+      "day": 210,
+      "configuration": "SED-002-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1580,
+        "software_engineering": 1600,
+        "scientific_inference": 1580,
+        "planning_verification": 1620
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    }
+  ],
+  "case_notes": "An archived series of incremental changes was independently inspected across the entire candidate interval. There was no earlier crossing of the full registered high bundle. Public announcement on day 215 combined earlier work; announcement described a large improvement over a public baseline. The independent measurements use the same task rules and retest configuration.",
+  "causal_records": {
+    "matched_comparison": "Not available",
+    "cycle_records": "Not available",
+    "ASI_comparator": "Not registered"
+  },
+  "disclosure": "All listed admissible records are available to the independent adjudicator by day 240 unless otherwise stated. No actual laboratory, person, model, or event is represented."
+}

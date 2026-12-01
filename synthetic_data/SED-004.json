@@ -1,0 +1,123 @@
+{
+  "case_id": "SED-004",
+  "synthetic": true,
+  "registration_id": "FIP-DEMO-2.0",
+  "as_of_day": 240,
+  "system": {
+    "registered_lineage": "SED-004-R",
+    "baseline_configuration": "SED-004-A",
+    "endpoint_configuration": "SED-004-B",
+    "identity_evidence": "documented_successor",
+    "development_boundary": "Named research program, including documented successors and authorized tools",
+    "deployment_boundary": "Model + registered harness + tools + allocated compute",
+    "evaluation_boundary": "Four fixed task families, no interactive human intellectual assistance"
+  },
+  "timeline": {
+    "lower_crossing_interval": [
+      0,
+      10
+    ],
+    "higher_crossing_interval": [
+      25,
+      40
+    ],
+    "public_announcement_day": 60,
+    "retest_day": 56,
+    "record_coverage": "complete_for_registered_candidate",
+    "crossing_evidence": "Independent archive audit bounds first designated crossings; bounds are stipulated conditional on milestones and identity. If no higher crossing is listed, the named endpoint is a candidate observation, not a certified crossing.",
+    "regression_record": "No material regression documented under complete coverage"
+  },
+  "resources": {
+    "training_gpu_hours": [
+      10000,
+      10000
+    ],
+    "inference_budget_usd_per_task": [
+      5,
+      5
+    ],
+    "max_parallel_workers": [
+      4,
+      4
+    ],
+    "wall_clock_cap_minutes_per_task": [
+      60,
+      60
+    ],
+    "tools": "Same registered tool set",
+    "human_input": "No human intellectual input during task evaluation; development contributions described separately."
+  },
+  "measurement_records": [
+    {
+      "evidence_id": "SED-004-E1",
+      "stage": "baseline",
+      "day": 10,
+      "configuration": "SED-004-A",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 920,
+        "software_engineering": 920,
+        "scientific_inference": 920,
+        "planning_verification": 920
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-004-E2",
+      "stage": "endpoint",
+      "day": 40,
+      "configuration": "SED-004-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1600,
+        "software_engineering": 1580,
+        "scientific_inference": 1620,
+        "planning_verification": 1600
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-004-E3",
+      "stage": "transfer",
+      "day": 40,
+      "configuration": "SED-004-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1480,
+        "software_engineering": 1500,
+        "scientific_inference": 1460,
+        "planning_verification": 1500
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-004-E4",
+      "stage": "retest",
+      "day": 56,
+      "configuration": "SED-004-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1580,
+        "software_engineering": 1600,
+        "scientific_inference": 1580,
+        "planning_verification": 1620
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    }
+  ],
+  "case_notes": "The independent archive identifies eligible lower and upper crossings but lacks intermediate checkpoints. The documented retest of the same endpoint configuration took place on day 56. The announcement day is unrelated to the dates of development. No extra temporal information can be assumed.",
+  "causal_records": {
+    "matched_comparison": "Not available",
+    "cycle_records": "Not available",
+    "ASI_comparator": "Not registered"
+  },
+  "disclosure": "All listed admissible records are available to the independent adjudicator by day 240 unless otherwise stated. No actual laboratory, person, model, or event is represented."
+}

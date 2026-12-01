@@ -1,0 +1,1 @@
+run_id,condition,model_version,effort,case_id,case_hash,registration_hash,protocol_hash,context_hash,order_index,duration_class_days,reference_occurrence_after_unblinding,predicted_occurrence,duration_lower_days,duration_upper_days,rationale_score,missing_or_invalid,elapsed_seconds,cost,notes

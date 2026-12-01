@@ -1,0 +1,53 @@
+{
+  "case_id": "",
+  "registration_id": "FIP-DEMO-2.0",
+  "assessor_id": "",
+  "configuration": {
+    "provider": "",
+    "model_exact_version": "",
+    "effort_or_parameters": "",
+    "run_id": "",
+    "context_hash": "",
+    "tools": "",
+    "memory_retrieval": "",
+    "order_index": null
+  },
+  "criteria": {
+    "lineage": "unresolved",
+    "baseline": "unresolved",
+    "magnitude_breadth": "unresolved",
+    "transfer": "unresolved",
+    "persistence": "unresolved",
+    "deadline": "unresolved",
+    "evidence_quality": "unresolved",
+    "duration_30": "unresolved",
+    "duration_180": "unresolved"
+  },
+  "duration_interval_days": null,
+  "occurrence": {
+    "30": "unresolved",
+    "180": "unresolved"
+  },
+  "coverage": "",
+  "mechanism": {
+    "added_compute": "unresolved",
+    "innovation": "unresolved",
+    "interaction": "unresolved",
+    "recursive_feedback": "unresolved",
+    "autonomous_RSI": "unresolved",
+    "sustained_RSI": "unresolved",
+    "acceleration": "unresolved",
+    "ASI": "unresolved"
+  },
+  "evidence_ids_by_finding": {},
+  "conflicts": [],
+  "missing_evidence": [],
+  "rationale": "",
+  "verification": {
+    "scope": "",
+    "status_30": "unresolved",
+    "status_180": "unresolved",
+    "as_of_day": 240
+  },
+  "alternative_interpretations": []
+}

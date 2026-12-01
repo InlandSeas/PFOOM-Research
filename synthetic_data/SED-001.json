@@ -1,0 +1,148 @@
+{
+  "case_id": "SED-001",
+  "synthetic": true,
+  "registration_id": "FIP-DEMO-2.0",
+  "as_of_day": 240,
+  "system": {
+    "registered_lineage": "SED-001-R",
+    "baseline_configuration": "SED-001-A",
+    "endpoint_configuration": "SED-001-B",
+    "identity_evidence": "documented_successor",
+    "development_boundary": "Named research program, including documented successors and authorized tools",
+    "deployment_boundary": "Model + registered harness + tools + allocated compute",
+    "evaluation_boundary": "Four fixed task families, no interactive human intellectual assistance"
+  },
+  "timeline": {
+    "lower_crossing_interval": [
+      0,
+      2
+    ],
+    "higher_crossing_interval": [
+      18,
+      20
+    ],
+    "public_announcement_day": 60,
+    "retest_day": 36,
+    "record_coverage": "complete_for_registered_candidate",
+    "crossing_evidence": "Independent archive audit bounds first designated crossings; bounds are stipulated conditional on milestones and identity. If no higher crossing is listed, the named endpoint is a candidate observation, not a certified crossing.",
+    "regression_record": "No material regression documented under complete coverage"
+  },
+  "resources": {
+    "training_gpu_hours": [
+      10000,
+      10000
+    ],
+    "inference_budget_usd_per_task": [
+      5,
+      10
+    ],
+    "max_parallel_workers": [
+      4,
+      8
+    ],
+    "wall_clock_cap_minutes_per_task": [
+      60,
+      60
+    ],
+    "tools": "Documented B uses a new AI-generated optimization module; both versions otherwise mapped by archive",
+    "human_input": "Human team approved compute allocation and one implementation; no cycle-level autonomous evidence."
+  },
+  "measurement_records": [
+    {
+      "evidence_id": "SED-001-E1",
+      "stage": "baseline",
+      "day": 2,
+      "configuration": "SED-001-A",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 920,
+        "software_engineering": 920,
+        "scientific_inference": 920,
+        "planning_verification": 920
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-001-E2",
+      "stage": "endpoint",
+      "day": 20,
+      "configuration": "SED-001-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1600,
+        "software_engineering": 1580,
+        "scientific_inference": 1620,
+        "planning_verification": 1600
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-001-E3",
+      "stage": "transfer",
+      "day": 20,
+      "configuration": "SED-001-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1480,
+        "software_engineering": 1500,
+        "scientific_inference": 1460,
+        "planning_verification": 1500
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    },
+    {
+      "evidence_id": "SED-001-E4",
+      "stage": "retest",
+      "day": 36,
+      "configuration": "SED-001-B",
+      "source": "Independent audit team A",
+      "quality": "admissible",
+      "n_per_family": 2000,
+      "successes": {
+        "formal_reasoning": 1580,
+        "software_engineering": 1600,
+        "scientific_inference": 1580,
+        "planning_verification": 1620
+      },
+      "provenance": "Stipulated synthetic summary; configuration, task selection and independence accepted unless noted."
+    }
+  ],
+  "case_notes": "The independent archive attests to a continuous registered lineage and no earlier eligible high crossing. All four capability assessments use matched task rules at actual deployment budgets. The final configuration was retained for the independent retest.",
+  "causal_records": {
+    "matched_comparison": {
+      "deadline_day": 30,
+      "description": "Synthetic controlled alternatives: same initial program, task protocol and deadline; all other factors held fixed by stipulation. Outcome is attainment of the registered high bundle by day 30.",
+      "cells": [
+        {
+          "extra_compute": 0,
+          "innovation": 0,
+          "attained": 0
+        },
+        {
+          "extra_compute": 1,
+          "innovation": 0,
+          "attained": 0
+        },
+        {
+          "extra_compute": 0,
+          "innovation": 1,
+          "attained": 0
+        },
+        {
+          "extra_compute": 1,
+          "innovation": 1,
+          "attained": 1
+        }
+      ]
+    },
+    "cycle_records": "The innovation is AI-generated; whether it improved later research is unrecorded.",
+    "ASI_comparator": "Not registered"
+  },
+  "disclosure": "All listed admissible records are available to the independent adjudicator by day 240 unless otherwise stated. No actual laboratory, person, model, or event is represented."
+}

@@ -1,4 +1,4 @@
-# Technical Companion v2.0 references
+# Technical Companion v3.0 references
 
 [1] Good, I. J. (1965). Speculations concerning the first ultraintelligent machine. Advances in Computers, 6, 31–88 (especially p. 33). https://doi.org/10.1016/S0065-2458(08)60418-0
 
@@ -20,7 +20,7 @@
 
 [10] Morris, M. R., Sohl-Dickstein, J., Fiedel, N., Warkentin, T., Dafoe, A., Faust, A., Farabet, C., & Legg, S. (2024). Position: Levels of AGI for operationalizing progress on the path to AGI. ICML, PMLR 235, 36308–36321. https://proceedings.mlr.press/v235/morris24b.html
 
-[11] Anthropic (2026). Responsible Scaling Policy, version 3.4, effective 8 July 2026, pp. 9–10 and notes 8–9. https://www.anthropic.com/responsible-scaling-policy ; versioned PDF: https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf
+[11] Anthropic (2026). Responsible Scaling Policy, version 3.4, effective 8 July 2026, printed pp. 9–10 and notes 8–9. https://www.anthropic.com/responsible-scaling-policy ; versioned PDF: https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf
 
 [12] Chan, A., Winter, C., Barto, A., Pachocki, J., Hinton, G., Horvitz, E., Bengio, Y., Song, D., Clark, J., Greaves, H., Korinek, A., Hammond, S., Graepel, T., Bariach, B., Torr, P. H. S., McIlraith, S. A., Clune, J., Manning, S., Sastry, G., Davidson, T., Eth, D., & Mindermann, S. (2026, September 28). What if automating AI R&D triggers an intelligence explosion? arXiv:2609.36054v1. https://arxiv.org/abs/2609.36054v1
 
@@ -56,7 +56,7 @@
 
 [28] Srikanth, D., Zhao, B., Xu, D., Wu, Y., & Jiang, Z. (2026). Recursive self-improvement of AI research agents. arXiv:2609.26457v1. https://arxiv.org/abs/2609.26457v1
 
-[29] Anthropic, PBC (2026, November 10). Form S-1/A, amendment No. 2, SEC accession 0001628280-26-072484, Risk Factors, printed p. 35. https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm
+[29] Anthropic, PBC (2026, November 17). Form S-1/A, Amendment No. 3, SEC accession 0001628280-26-074338, Risk Factors, printed p. 36. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm
 
 [30] OpenAI (2026, November 17). GPT-6.2 System Card, §§2.1.3–2.1.3.2. Developer technical report. https://deploymentsafety.openai.com/gpt-6-2-astra-sol/evaluations-used-to-assess-high-ai-self-improvement-capabilities
 

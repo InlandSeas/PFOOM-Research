@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.1 (2026-12-01; repository packaging correction)
+
+- Consolidates the complete repository tree after the initial web upload misplaced some files. Restores the intended paths and includes the author-delivered v3.0 paper PDF. No manuscript, protocol, fixture, answer-key or checker changes.
+- Updates repository citation metadata and designates a corrective release tag; preserves the original v3.0 publication history.
+
 ## 3.0 (2026-12-01)
 
 - Publication manuscript and metadata updated after bounded Claude review; clarified operational FOOM, notation, Anthropic citations and announced waiting periods.

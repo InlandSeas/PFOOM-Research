@@ -17,3 +17,5 @@ Primary exploratory endpoint: agreement with preregistered reference occurrence 
 ## Stopping and refinement
 
 Start with a small demonstration; expand only if findings justify it. Freeze the original results before changing rules. Test revisions on new, held-out dossiers rather than claiming validation on the same cases. For real histories, use archived configurations, real task-family sampling, qualified reviewers and a predeclared evidence access protocol; protect restricted records. Validate against independent reference assessments where possible. No need to build or run a recursively improving AI. The current paper supplies the design and logically derived example classifications only; it reports no investigator experiment or calibrated probability.
+
+Some published fixture preambles include interpretive cues (e.g., descriptions of missing crossings or conflicting evidence). They are demonstration materials; construct neutral, unseen cases for a blinded evaluation.

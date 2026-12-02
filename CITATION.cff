@@ -5,7 +5,7 @@ title: "Characterizing P(FOOM): FOOM Identification Protocol research materials"
 type: dataset
 repository-code: "https://github.com/InlandSeas/PFOOM-Research"
 url: "https://github.com/InlandSeas/PFOOM-Research"
-version: "3.0"
+version: "3.0.1"
 date-released: 2026-12-01
 authors:
   - family-names: Drypen

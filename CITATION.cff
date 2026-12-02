@@ -1,9 +1,11 @@
-# Proposed citation metadata; no DOI or URL assigned yet.
+# Publication metadata; no DOI assigned.
 cff-version: 1.2.0
 message: "If you use these materials, please cite this release and the associated paper."
 title: "Characterizing P(FOOM): FOOM Identification Protocol research materials"
 type: dataset
-version: "2.0"
+repository-code: "https://github.com/InlandSeas/PFOOM-Research"
+url: "https://github.com/InlandSeas/PFOOM-Research"
+version: "3.0"
 date-released: 2026-12-01
 authors:
   - family-names: Drypen
@@ -15,4 +17,4 @@ preferred-citation:
     - family-names: Drypen
       given-names: Gary
   year: 2026
-  version: "2.0"
+  version: "3.0"
